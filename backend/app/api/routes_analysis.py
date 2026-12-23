@@ -13,6 +13,7 @@ from fastapi.responses import FileResponse, Response
 from app.api.validation import StringDetailRoute
 from app.analysis.biomechanics import compute_frame_biomechanics
 from app.analysis.capture_quality import assess_capture
+from app.analysis.camera_view import estimate_camera_view
 from app.analysis.metrics import compute_all, measurement_evidence
 from app.analysis.phases import segment
 from app.analysis.rating import rate_release_timing
@@ -37,7 +38,7 @@ from app.core.media_import import prepare_upload
 from app.core.video import AnalysisBusy, MAX_CLIP_DURATION_MS, inference_slot, validate_video
 from app.pose import get_backend
 from app.pose.ball_detector import track_window
-from app.schemas.analysis import AnalysisResult
+from app.schemas.analysis import AnalysisResult, CameraViewEstimate
 from app.schemas.benchmark import BenchmarkProfile
 from app.schemas.pose import ShotSequence
 from app.schemas.media_source import ClipImportRequest, parse_import_request
@@ -161,8 +162,8 @@ def _create_analysis(
             with inference_slot(cfg.analysis_concurrency):
                 backend = get_backend(cfg)
                 if media_source and media_source.subject_roi is not None:
-                    if backend.name != "yolo":
-                        raise ValueError("subject ROI requires the YOLO pose backend")
+                    if backend.name not in {"yolo", "rtmo"}:
+                        raise ValueError("subject ROI requires the YOLO or RTMO pose backend")
                     sequence = backend.estimate_video(video_path, subject_roi=media_source.subject_roi)
                 else:
                     sequence = backend.estimate_video(video_path)
@@ -281,6 +282,24 @@ def compare_with_template(
     template = _resolve_template(cfg, template_id)
     player_metrics, evidence = measurement_inputs(base)
     return _compare_result(cfg, base, template, player_metrics, evidence)
+
+
+@router.get("/analysis/{analysis_id}/view", response_model=CameraViewEstimate)
+def analysis_view(analysis_id: str, cfg: Cfg) -> CameraViewEstimate:
+    """Read saved raw poses for a viewing hint without re-comparing or writing a report."""
+    _result_path(cfg, analysis_id)
+    with analysis_lock(cfg.data_dir, analysis_id):
+        base = _load_result(cfg, analysis_id)
+        if media_expired(base.media_expires_at):
+            raise HTTPException(410, "camera-view pose evidence has expired")
+        keypoints_path = cfg.keypoints_dir / f"{analysis_id}.json"
+        if keypoints_path.is_file():
+            sequence = ShotSequence.model_validate_json(keypoints_path.read_text(encoding="utf-8"))
+        elif base.player_sequence is not None:
+            sequence = base.player_sequence
+        else:
+            raise HTTPException(410, "camera-view pose evidence is no longer available")
+        return estimate_camera_view(sequence, base.phases)
 
 
 @router.get("/analysis/{analysis_id}/replay", response_model=ReplayPayload)

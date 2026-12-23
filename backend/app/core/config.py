@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     )
 
     data_dir: Path = REPO_ROOT / "data"
-    pose_backend: Literal["rfdetr", "mediapipe", "yolo"] = "yolo"
+    pose_backend: Literal["rfdetr", "mediapipe", "yolo", "rtmo"] = "yolo"
     model_path: Path = REPO_ROOT / "models" / "yolo11n-pose.pt"
     ball_model_path: Path = REPO_ROOT / "models" / "yolo11n.pt"
     ball_min_conf: float = Field(default=0.25, ge=0.0, le=1.0)
@@ -29,6 +29,8 @@ class Settings(BaseSettings):
     analysis_timeout_s: float = Field(default=120, gt=0, le=600)
     allowed_origins: str = "http://localhost:3000"
     warm_model: bool = False
+    sync_port: int = Field(default=8443, ge=1, le=65535)
+    sync_https_origin: str | None = None
     # Roboflow API key, required only when pose_backend = "rfdetr".
     rf_api_key: str | None = None
     # Frame-by-frame comparison domain (players / action templates / clips).
@@ -90,6 +92,10 @@ class Settings(BaseSettings):
     @property
     def raw_videos_dir(self) -> Path:
         return self.data_dir / "raw_videos" / "curry"
+
+    @property
+    def reference_views_dir(self) -> Path:
+        return self.data_dir / "reference_views"
 
 
 @lru_cache

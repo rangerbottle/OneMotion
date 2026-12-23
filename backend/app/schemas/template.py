@@ -32,6 +32,15 @@ class DerivedValue(BaseModel):
     unavailable_reason: str | None = None
 
 
+class TemplateShotTiming(BaseModel):
+    """Canonical-clip-local phases plus the verified full-source window."""
+
+    phases: list[PhaseSegment]
+    source_start_ms: int = Field(ge=0)
+    source_end_ms: int = Field(gt=0)
+    timing_reliable: bool
+
+
 class BiomechanicsFrame(BaseModel):
     frame_idx: int
     t_ms: int
