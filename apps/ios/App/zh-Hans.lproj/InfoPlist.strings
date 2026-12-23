@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "使用相机录制投篮训练，在本机追踪篮球、篮筐和球场线。";
+"NSHealthShareUsageDescription" = "按出手时间匹配本场训练的心率记录，在本机查看各心率区间的投篮命中率。";
+"NSLocalNetworkUsageDescription" = "连接已配对的 Mac，同步训练和录像，发送选中的投篮片段进行分析。";
+"NSPhotoLibraryAddUsageDescription" = "将压缩后的训练录像保存到照片。";
