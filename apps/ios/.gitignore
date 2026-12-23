@@ -1,0 +1,10 @@
+# Private-edition assets: licensed reference footage, its benchmark and the
+# converted pose model stay local (same policy as the root .gitignore).
+App/curry_v3_reference.mp4
+App/curry_v3.json
+App/ShotPose.mlpackage/
+
+# Xcode / SwiftPM local state
+xcuserdata/
+.build/
+DerivedData/

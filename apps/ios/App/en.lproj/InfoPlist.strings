@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Record shooting workouts and track the ball, hoop and court lines on this phone.";
+"NSHealthShareUsageDescription" = "Match heart rate recorded during this drill with shot times to show accuracy by heart rate on this phone.";
+"NSLocalNetworkUsageDescription" = "Connect to your paired Mac for workout sync and send selected shots for analysis.";
+"NSPhotoLibraryAddUsageDescription" = "Save your compressed practice recordings to Photos.";

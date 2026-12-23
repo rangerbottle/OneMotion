@@ -1,0 +1,660 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06E9B9E77A9FFBD6290CF45B /* ReferenceManifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 001B9DB5D70D7FA9B52A6F78 /* ReferenceManifest.json */; };
+		086E40C35C1CD7904A2DB7E5 /* StudioComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265E9E1976B49121902FABD4 /* StudioComponents.swift */; };
+		0D1EAA4C33A60EBB16DAC168 /* CoachSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D3C68854297EA829AB1B5DA /* CoachSearch.swift */; };
+		0FA82E3FCD6D2AD0BC1D2A12 /* curry_v3.json in Resources */ = {isa = PBXBuildFile; fileRef = B29ADCEED8220708F6642BFB /* curry_v3.json */; };
+		116EEECE7AC24270111F2BD9 /* CourtVision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C941A0D4B1A8669E13ADFA4 /* CourtVision.swift */; };
+		1250DA09904D3D519ABF09CB /* ReleaseTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 653D18A565054995A81377E1 /* ReleaseTimeline.swift */; };
+		12D87B77D8CA9E9F9ABE684C /* CoachPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A9002B120C604BFB1C5AB8 /* CoachPanel.swift */; };
+		144B1B2A229F1A006332A8D2 /* Practice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66221F128046584328BF197D /* Practice.swift */; };
+		16ABC2C780D974FB6D921108 /* CourtLines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C95ACF85069B859B2DDB73B /* CourtLines.swift */; };
+		17A34B3CB5BED7E93BCD67EA /* CourtMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 353BFE650A3D4C0FE327AABE /* CourtMedia.swift */; };
+		1864B8B8A842E1F5881C01F3 /* Monitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B011EA030F2D31E79EDB1AC /* Monitor.swift */; };
+		1C3C635C6354FF221546AE7C /* BatchRanges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9345EC58B06E16A3A19F8B9B /* BatchRanges.swift */; };
+		1FD1123631B5EEEEBB221EAD /* DrillPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18224EDDEB46F8E97DA7DF81 /* DrillPicker.swift */; };
+		22CDE63653C10D35CA6DE1C5 /* DuoDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7123D4914CFD6B8292B907D1 /* DuoDemo.swift */; };
+		24D2262E25FC8A2EB2BE799C /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = E63230037F6E9025E845E6FD /* InfoPlist.strings */; };
+		340DDFFE6ED86C5E4C45A35E /* RimMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B93A51AFA255C5EEBA0E67 /* RimMotion.swift */; };
+		360C1EC47081FB721FEA704D /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26BAEF93FDF8298CF5BFB85D /* PracticeSession.swift */; };
+		36C26E9806B18C4BDEA907D3 /* ReferenceFilm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C700E38D5E440DFCC952A3E /* ReferenceFilm.swift */; };
+		46F871CD4A4C8633909430E0 /* Court.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8387106B6149DBFBF505FEA5 /* Court.swift */; };
+		49C6E1D5F3CD3BB2CFC9AD3E /* WorkoutMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49F3A3D36C12155FFA3C06F8 /* WorkoutMedia.swift */; };
+		4B1906F41EF928B666FCE64F /* Capture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52515CB7C4E7926AAC280F6E /* Capture.swift */; };
+		52B202382014ED2EF2C9F9C2 /* ReviewSlice.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6D525E8867B26788C9C7082 /* ReviewSlice.swift */; };
+		537389A723332FBABCD6CE4E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E5B8BD1B78FA0DCE4484822D /* Assets.xcassets */; };
+		5866AC482D1D11317943620F /* AttemptReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE73C3979FB21EFFEED5008 /* AttemptReview.swift */; };
+		59CFF6FD4F9BD184E389BB54 /* curry_v3_reference.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = D9FDDF89B546FB7821F9E434 /* curry_v3_reference.mp4 */; };
+		5A7A9FF287A7E52DCA1054E3 /* DevicePose.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B75C7A3462EDB5F141DE176 /* DevicePose.swift */; };
+		5D1875352A1DC65107460BCD /* DrillReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = F53FD05F073D470ECF302628 /* DrillReview.swift */; };
+		5E2A6521EE10A14DC330EAB8 /* UnfoldFlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = E82B7C5BAA670CAE9021A351 /* UnfoldFlight.swift */; };
+		5E8AA90E00387EC0B61FC9E0 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = D268F38210F09C5BD69F1B34 /* Language.swift */; };
+		5F7E51AA8BB8D0EDC5777174 /* OneMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAB497BB802B334792365B3F /* OneMotion.swift */; };
+		609BCA3FF8D06104DC5FA800 /* Service.swift in Sources */ = {isa = PBXBuildFile; fileRef = B358215296FAF4863942E16F /* Service.swift */; };
+		60D500C9B8F3EDCFF8EE55CF /* Drills.json in Resources */ = {isa = PBXBuildFile; fileRef = B308069F793EAA141F70ADD4 /* Drills.json */; };
+		628A0140278E51A3381F2208 /* CourtOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BBE1CCD9CE63D5ABC8B9EA8 /* CourtOverlay.swift */; };
+		6834D853A6F4DF593885DC7B /* AccountSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 762A426453FF3260498D1DBB /* AccountSync.swift */; };
+		69B65F34F57CC6D7F29B80F7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 46D17190EF3EE6FB1A6DC0F6 /* PrivacyInfo.xcprivacy */; };
+		6A04E18D9B1AA565B142B20B /* TrainingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B019316927A56D32731C1D27 /* TrainingSession.swift */; };
+		6B9E2C6C6DC9E344AFD06D7E /* Review.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFC3C8A7AD46033A8FB365D /* Review.swift */; };
+		70AB96D1FF4823B981A8737B /* DuoCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1602F85F76D4AC071248227C /* DuoCapture.swift */; };
+		76D76188C528F30E34F49AD1 /* ShotCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55148A923B7D52414EB2305A /* ShotCoach.swift */; };
+		7822D4940A117A1D2432082A /* LiveRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A95527675BD37C1A8B83BF5 /* LiveRecorder.swift */; };
+		7C6CC6ECCB7753F79AFD93BC /* ShotPose.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 5A27D102F2EBE47E60F1F3C6 /* ShotPose.mlpackage */; };
+		8244562D74E39528EFAF7B5B /* Analysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3DDABA42348B908CE0866 /* Analysis.swift */; };
+		8370B2BFFF5A6CD7491DA5D0 /* WorkoutClip.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE18661FA523EE2864F52934 /* WorkoutClip.swift */; };
+		84208F7D549B9EDBF9706213 /* WorkoutScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53126F7989B019AF6B073257 /* WorkoutScreen.swift */; };
+		85048CAEE22E93E15CE7DD16 /* SpatialReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4FBEB90E687BE86BCD29D64 /* SpatialReview.swift */; };
+		85FAFC297554EC5E0A86B499 /* LocalShot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B1D88A1F98CB6789C86F097 /* LocalShot.swift */; };
+		86F073F4475D10943535E0F9 /* ShootingProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2126F5071B42A274A4B4D0 /* ShootingProgress.swift */; };
+		884305E9D3CB1BADC52C19BF /* CourtLineTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A70041A99CBCA1643085AB44 /* CourtLineTracker.swift */; };
+		8F8DFFAAF31E9C8E5F7A29DC /* CourtRange.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFC2DBF55D27701551FEE439 /* CourtRange.swift */; };
+		91A0FA4B32C8D237E65F21B0 /* ShotComparison.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52435886EAE037A615D25910 /* ShotComparison.swift */; };
+		93C0E17864AF9394EB12CFA7 /* ShotReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2DE9DA98F3A7061833FE03 /* ShotReview.swift */; };
+		9780EE9A96C9B1EB7A961FB8 /* RecordingGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACEAFAB07365A478823AAF05 /* RecordingGuard.swift */; };
+		99E8B65F15FB351CDB75EC22 /* ShotMetric.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC63D927FCFA1B1D681F1AA2 /* ShotMetric.swift */; };
+		9DD2167050D509EE576A6EED /* WorkoutMovie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10BA3DBC34F2AFA2026F2270 /* WorkoutMovie.swift */; };
+		A6011CF0A1F002160CB88A65 /* RangeEdit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AAADFD825A4344935424DC2 /* RangeEdit.swift */; };
+		AAA6FE882B1781C4469B17A9 /* FormGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A980EBE9D6616CD7DC0A4057 /* FormGuide.swift */; };
+		AC7B1E47105B64BBC0773558 /* MotionStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3807A2B7CD67DFE9F12EA38 /* MotionStyle.swift */; };
+		AE093FD7C4428C7354847368 /* Playback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16FFE802B1582E139E98E3FF /* Playback.swift */; };
+		B07A7500C185C2B22DC84464 /* PoseSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252F9CBDD5765D432752B5B8 /* PoseSurface.swift */; };
+		B476F6D6CE0541FAC0D5F83D /* HandReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66D534F3D7250AEFA58CC12F /* HandReview.swift */; };
+		B88025CD365F815ACE6B28EE /* ReleaseReadings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5EBA4055180973771EED74E /* ReleaseReadings.swift */; };
+		BA30B9384740EF3CADC34FE0 /* ShotTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C9CE7A3E6540DFB17AD0BA3 /* ShotTools.swift */; };
+		BBB2D1065C505AB13C08CB09 /* WorkoutHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A6C9DAA3CDDE8727BEFE8B /* WorkoutHistory.swift */; };
+		BBF5EA6FBB3ECCF569554772 /* ShotChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 487C2B432FB4E6F1AE35F8D7 /* ShotChart.swift */; };
+		BD5680071F66F13B25E8457F /* ReleaseReplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C17AF505579BC099DB4BE3D /* ReleaseReplay.swift */; };
+		BD62232FDAA09255BC528ADB /* DrillCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1262919D5FA03007C566660D /* DrillCoach.swift */; };
+		BE89C1362E206A5BEECD3B05 /* WorkoutReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB0692E6E478B46D68A0FB3 /* WorkoutReview.swift */; };
+		C59B69FC4F9FB3FAAA613545 /* CourtGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1BC5B309B26B98C610608C /* CourtGuide.swift */; };
+		CF485AF095B828F86D8B297C /* DayComparison.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80FA59AB1A11D7D52D0CF987 /* DayComparison.swift */; };
+		D39AEEAF48446F05DF2AE533 /* AccountSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604438B1894CAE459DBA8C95 /* AccountSettings.swift */; };
+		D82CF8E93365A231A5F0EC14 /* DrillInsights.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1D45DBBD8E25C06B8C1C629 /* DrillInsights.swift */; };
+		D9DE8FB3D65F36EAC73B282A /* SyncClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5674513AB0BF431C4705CBF /* SyncClient.swift */; };
+		DD06517301F70CD1628CF140 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D0251E9BDA2BEC604B5130D3 /* Localizable.strings */; };
+		E2675D60D6227E5AC668E3EE /* ReelPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0240E3D44E41460FE90505B3 /* ReelPlayer.swift */; };
+		F439A46DB1AC0FA5508D388B /* DrillTrends.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4994D96FD2383B4954D5018 /* DrillTrends.swift */; };
+		F64B995F7FC54ECC6337AF2E /* SpatialShot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1765695BCB26DDBC331D6B3D /* SpatialShot.swift */; };
+		F7C0B174794C02744FDC4999 /* SyncRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DCADE3ACB4CF337AC9688D6 /* SyncRecord.swift */; };
+		FB8E71E520EACDF01F15E44D /* WorkoutStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0E327DF68ED55431C5411C /* WorkoutStore.swift */; };
+		FD39DDC42DC6F0498CCB0F7E /* ComparePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9C520A965510D38DA44759 /* ComparePanel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		001B9DB5D70D7FA9B52A6F78 /* ReferenceManifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ReferenceManifest.json; sourceTree = "<group>"; };
+		0240E3D44E41460FE90505B3 /* ReelPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelPlayer.swift; sourceTree = "<group>"; };
+		0B1D88A1F98CB6789C86F097 /* LocalShot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalShot.swift; sourceTree = "<group>"; };
+		0DFC3C8A7AD46033A8FB365D /* Review.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Review.swift; sourceTree = "<group>"; };
+		10BA3DBC34F2AFA2026F2270 /* WorkoutMovie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutMovie.swift; sourceTree = "<group>"; };
+		1262919D5FA03007C566660D /* DrillCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillCoach.swift; sourceTree = "<group>"; };
+		1602F85F76D4AC071248227C /* DuoCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuoCapture.swift; sourceTree = "<group>"; };
+		16FFE802B1582E139E98E3FF /* Playback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Playback.swift; sourceTree = "<group>"; };
+		1765695BCB26DDBC331D6B3D /* SpatialShot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialShot.swift; sourceTree = "<group>"; };
+		18224EDDEB46F8E97DA7DF81 /* DrillPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillPicker.swift; sourceTree = "<group>"; };
+		1A95527675BD37C1A8B83BF5 /* LiveRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveRecorder.swift; sourceTree = "<group>"; };
+		252F9CBDD5765D432752B5B8 /* PoseSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseSurface.swift; sourceTree = "<group>"; };
+		265E9E1976B49121902FABD4 /* StudioComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioComponents.swift; sourceTree = "<group>"; };
+		26BAEF93FDF8298CF5BFB85D /* PracticeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSession.swift; sourceTree = "<group>"; };
+		299E854C4BB8273DEDC5D297 /* OneMotion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OneMotion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BF3DDABA42348B908CE0866 /* Analysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Analysis.swift; sourceTree = "<group>"; };
+		2C3F4835B73D8B88BC40FA5D /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		353BFE650A3D4C0FE327AABE /* CourtMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtMedia.swift; sourceTree = "<group>"; };
+		3D9C520A965510D38DA44759 /* ComparePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparePanel.swift; sourceTree = "<group>"; };
+		46D17190EF3EE6FB1A6DC0F6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		487C2B432FB4E6F1AE35F8D7 /* ShotChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotChart.swift; sourceTree = "<group>"; };
+		49F3A3D36C12155FFA3C06F8 /* WorkoutMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutMedia.swift; sourceTree = "<group>"; };
+		4C941A0D4B1A8669E13ADFA4 /* CourtVision.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtVision.swift; sourceTree = "<group>"; };
+		4D3C68854297EA829AB1B5DA /* CoachSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachSearch.swift; sourceTree = "<group>"; };
+		52435886EAE037A615D25910 /* ShotComparison.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotComparison.swift; sourceTree = "<group>"; };
+		52515CB7C4E7926AAC280F6E /* Capture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Capture.swift; sourceTree = "<group>"; };
+		53126F7989B019AF6B073257 /* WorkoutScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutScreen.swift; sourceTree = "<group>"; };
+		55148A923B7D52414EB2305A /* ShotCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotCoach.swift; sourceTree = "<group>"; };
+		56A9002B120C604BFB1C5AB8 /* CoachPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachPanel.swift; sourceTree = "<group>"; };
+		5A27D102F2EBE47E60F1F3C6 /* ShotPose.mlpackage */ = {isa = PBXFileReference; path = ShotPose.mlpackage; sourceTree = "<group>"; };
+		5AAADFD825A4344935424DC2 /* RangeEdit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RangeEdit.swift; sourceTree = "<group>"; };
+		5C17AF505579BC099DB4BE3D /* ReleaseReplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReleaseReplay.swift; sourceTree = "<group>"; };
+		5D2DE9DA98F3A7061833FE03 /* ShotReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotReview.swift; sourceTree = "<group>"; };
+		5DC52977AE5B97D8C068E137 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		604438B1894CAE459DBA8C95 /* AccountSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSettings.swift; sourceTree = "<group>"; };
+		653D18A565054995A81377E1 /* ReleaseTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReleaseTimeline.swift; sourceTree = "<group>"; };
+		66221F128046584328BF197D /* Practice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Practice.swift; sourceTree = "<group>"; };
+		66D534F3D7250AEFA58CC12F /* HandReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandReview.swift; sourceTree = "<group>"; };
+		6BBE1CCD9CE63D5ABC8B9EA8 /* CourtOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtOverlay.swift; sourceTree = "<group>"; };
+		6C700E38D5E440DFCC952A3E /* ReferenceFilm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceFilm.swift; sourceTree = "<group>"; };
+		6C95ACF85069B859B2DDB73B /* CourtLines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtLines.swift; sourceTree = "<group>"; };
+		7123D4914CFD6B8292B907D1 /* DuoDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuoDemo.swift; sourceTree = "<group>"; };
+		762A426453FF3260498D1DBB /* AccountSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSync.swift; sourceTree = "<group>"; };
+		78B93A51AFA255C5EEBA0E67 /* RimMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RimMotion.swift; sourceTree = "<group>"; };
+		7D8F8B21C556820881DFA041 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7DCADE3ACB4CF337AC9688D6 /* SyncRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncRecord.swift; sourceTree = "<group>"; };
+		7DDB0939DE999BB5FB5DC69C /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		80FA59AB1A11D7D52D0CF987 /* DayComparison.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayComparison.swift; sourceTree = "<group>"; };
+		8387106B6149DBFBF505FEA5 /* Court.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Court.swift; sourceTree = "<group>"; };
+		8A1BC5B309B26B98C610608C /* CourtGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtGuide.swift; sourceTree = "<group>"; };
+		8B75C7A3462EDB5F141DE176 /* DevicePose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePose.swift; sourceTree = "<group>"; };
+		8C9CE7A3E6540DFB17AD0BA3 /* ShotTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotTools.swift; sourceTree = "<group>"; };
+		8D0E327DF68ED55431C5411C /* WorkoutStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutStore.swift; sourceTree = "<group>"; };
+		8FB0692E6E478B46D68A0FB3 /* WorkoutReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutReview.swift; sourceTree = "<group>"; };
+		9345EC58B06E16A3A19F8B9B /* BatchRanges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatchRanges.swift; sourceTree = "<group>"; };
+		9B011EA030F2D31E79EDB1AC /* Monitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Monitor.swift; sourceTree = "<group>"; };
+		A2A6C9DAA3CDDE8727BEFE8B /* WorkoutHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutHistory.swift; sourceTree = "<group>"; };
+		A3807A2B7CD67DFE9F12EA38 /* MotionStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionStyle.swift; sourceTree = "<group>"; };
+		A70041A99CBCA1643085AB44 /* CourtLineTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtLineTracker.swift; sourceTree = "<group>"; };
+		A980EBE9D6616CD7DC0A4057 /* FormGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormGuide.swift; sourceTree = "<group>"; };
+		ACEAFAB07365A478823AAF05 /* RecordingGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingGuard.swift; sourceTree = "<group>"; };
+		AEE73C3979FB21EFFEED5008 /* AttemptReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttemptReview.swift; sourceTree = "<group>"; };
+		AFC2DBF55D27701551FEE439 /* CourtRange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourtRange.swift; sourceTree = "<group>"; };
+		B019316927A56D32731C1D27 /* TrainingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingSession.swift; sourceTree = "<group>"; };
+		B1D45DBBD8E25C06B8C1C629 /* DrillInsights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillInsights.swift; sourceTree = "<group>"; };
+		B29ADCEED8220708F6642BFB /* curry_v3.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = curry_v3.json; sourceTree = "<group>"; };
+		B308069F793EAA141F70ADD4 /* Drills.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Drills.json; sourceTree = "<group>"; };
+		B358215296FAF4863942E16F /* Service.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Service.swift; sourceTree = "<group>"; };
+		BAB497BB802B334792365B3F /* OneMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneMotion.swift; sourceTree = "<group>"; };
+		BB36B82F2CB0D789D25B889F /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		C4994D96FD2383B4954D5018 /* DrillTrends.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillTrends.swift; sourceTree = "<group>"; };
+		C5EBA4055180973771EED74E /* ReleaseReadings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReleaseReadings.swift; sourceTree = "<group>"; };
+		D268F38210F09C5BD69F1B34 /* Language.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
+		D9FDDF89B546FB7821F9E434 /* curry_v3_reference.mp4 */ = {isa = PBXFileReference; path = curry_v3_reference.mp4; sourceTree = "<group>"; };
+		E4FBEB90E687BE86BCD29D64 /* SpatialReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialReview.swift; sourceTree = "<group>"; };
+		E5674513AB0BF431C4705CBF /* SyncClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncClient.swift; sourceTree = "<group>"; };
+		E5B8BD1B78FA0DCE4484822D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E82B7C5BAA670CAE9021A351 /* UnfoldFlight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnfoldFlight.swift; sourceTree = "<group>"; };
+		EB2126F5071B42A274A4B4D0 /* ShootingProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShootingProgress.swift; sourceTree = "<group>"; };
+		EC63D927FCFA1B1D681F1AA2 /* ShotMetric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotMetric.swift; sourceTree = "<group>"; };
+		EE18661FA523EE2864F52934 /* WorkoutClip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutClip.swift; sourceTree = "<group>"; };
+		F53FD05F073D470ECF302628 /* DrillReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillReview.swift; sourceTree = "<group>"; };
+		F6D525E8867B26788C9C7082 /* ReviewSlice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewSlice.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1C23077017866C5DEBD518E0 /* OneMotionCore */ = {
+			isa = PBXGroup;
+			children = (
+				2BF3DDABA42348B908CE0866 /* Analysis.swift */,
+				4D3C68854297EA829AB1B5DA /* CoachSearch.swift */,
+				8387106B6149DBFBF505FEA5 /* Court.swift */,
+				6C95ACF85069B859B2DDB73B /* CourtLines.swift */,
+				A70041A99CBCA1643085AB44 /* CourtLineTracker.swift */,
+				353BFE650A3D4C0FE327AABE /* CourtMedia.swift */,
+				AFC2DBF55D27701551FEE439 /* CourtRange.swift */,
+				4C941A0D4B1A8669E13ADFA4 /* CourtVision.swift */,
+				8B75C7A3462EDB5F141DE176 /* DevicePose.swift */,
+				B1D45DBBD8E25C06B8C1C629 /* DrillInsights.swift */,
+				F53FD05F073D470ECF302628 /* DrillReview.swift */,
+				B308069F793EAA141F70ADD4 /* Drills.json */,
+				A980EBE9D6616CD7DC0A4057 /* FormGuide.swift */,
+				66D534F3D7250AEFA58CC12F /* HandReview.swift */,
+				0B1D88A1F98CB6789C86F097 /* LocalShot.swift */,
+				252F9CBDD5765D432752B5B8 /* PoseSurface.swift */,
+				66221F128046584328BF197D /* Practice.swift */,
+				5AAADFD825A4344935424DC2 /* RangeEdit.swift */,
+				ACEAFAB07365A478823AAF05 /* RecordingGuard.swift */,
+				6C700E38D5E440DFCC952A3E /* ReferenceFilm.swift */,
+				C5EBA4055180973771EED74E /* ReleaseReadings.swift */,
+				653D18A565054995A81377E1 /* ReleaseTimeline.swift */,
+				F6D525E8867B26788C9C7082 /* ReviewSlice.swift */,
+				78B93A51AFA255C5EEBA0E67 /* RimMotion.swift */,
+				B358215296FAF4863942E16F /* Service.swift */,
+				EB2126F5071B42A274A4B4D0 /* ShootingProgress.swift */,
+				55148A923B7D52414EB2305A /* ShotCoach.swift */,
+				EC63D927FCFA1B1D681F1AA2 /* ShotMetric.swift */,
+				5D2DE9DA98F3A7061833FE03 /* ShotReview.swift */,
+				1765695BCB26DDBC331D6B3D /* SpatialShot.swift */,
+				E5674513AB0BF431C4705CBF /* SyncClient.swift */,
+				7DCADE3ACB4CF337AC9688D6 /* SyncRecord.swift */,
+				EE18661FA523EE2864F52934 /* WorkoutClip.swift */,
+				10BA3DBC34F2AFA2026F2270 /* WorkoutMovie.swift */,
+				8D0E327DF68ED55431C5411C /* WorkoutStore.swift */,
+			);
+			path = OneMotionCore;
+			sourceTree = "<group>";
+		};
+		27091D3B7F0DFDE17FFFFD47 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				604438B1894CAE459DBA8C95 /* AccountSettings.swift */,
+				762A426453FF3260498D1DBB /* AccountSync.swift */,
+				E5B8BD1B78FA0DCE4484822D /* Assets.xcassets */,
+				AEE73C3979FB21EFFEED5008 /* AttemptReview.swift */,
+				9345EC58B06E16A3A19F8B9B /* BatchRanges.swift */,
+				52515CB7C4E7926AAC280F6E /* Capture.swift */,
+				56A9002B120C604BFB1C5AB8 /* CoachPanel.swift */,
+				3D9C520A965510D38DA44759 /* ComparePanel.swift */,
+				8A1BC5B309B26B98C610608C /* CourtGuide.swift */,
+				6BBE1CCD9CE63D5ABC8B9EA8 /* CourtOverlay.swift */,
+				D9FDDF89B546FB7821F9E434 /* curry_v3_reference.mp4 */,
+				B29ADCEED8220708F6642BFB /* curry_v3.json */,
+				80FA59AB1A11D7D52D0CF987 /* DayComparison.swift */,
+				1262919D5FA03007C566660D /* DrillCoach.swift */,
+				18224EDDEB46F8E97DA7DF81 /* DrillPicker.swift */,
+				C4994D96FD2383B4954D5018 /* DrillTrends.swift */,
+				1602F85F76D4AC071248227C /* DuoCapture.swift */,
+				7123D4914CFD6B8292B907D1 /* DuoDemo.swift */,
+				7D8F8B21C556820881DFA041 /* Info.plist */,
+				D268F38210F09C5BD69F1B34 /* Language.swift */,
+				1A95527675BD37C1A8B83BF5 /* LiveRecorder.swift */,
+				9B011EA030F2D31E79EDB1AC /* Monitor.swift */,
+				A3807A2B7CD67DFE9F12EA38 /* MotionStyle.swift */,
+				BAB497BB802B334792365B3F /* OneMotion.swift */,
+				16FFE802B1582E139E98E3FF /* Playback.swift */,
+				26BAEF93FDF8298CF5BFB85D /* PracticeSession.swift */,
+				46D17190EF3EE6FB1A6DC0F6 /* PrivacyInfo.xcprivacy */,
+				0240E3D44E41460FE90505B3 /* ReelPlayer.swift */,
+				001B9DB5D70D7FA9B52A6F78 /* ReferenceManifest.json */,
+				5C17AF505579BC099DB4BE3D /* ReleaseReplay.swift */,
+				0DFC3C8A7AD46033A8FB365D /* Review.swift */,
+				487C2B432FB4E6F1AE35F8D7 /* ShotChart.swift */,
+				52435886EAE037A615D25910 /* ShotComparison.swift */,
+				5A27D102F2EBE47E60F1F3C6 /* ShotPose.mlpackage */,
+				8C9CE7A3E6540DFB17AD0BA3 /* ShotTools.swift */,
+				E4FBEB90E687BE86BCD29D64 /* SpatialReview.swift */,
+				265E9E1976B49121902FABD4 /* StudioComponents.swift */,
+				B019316927A56D32731C1D27 /* TrainingSession.swift */,
+				E82B7C5BAA670CAE9021A351 /* UnfoldFlight.swift */,
+				A2A6C9DAA3CDDE8727BEFE8B /* WorkoutHistory.swift */,
+				49F3A3D36C12155FFA3C06F8 /* WorkoutMedia.swift */,
+				8FB0692E6E478B46D68A0FB3 /* WorkoutReview.swift */,
+				53126F7989B019AF6B073257 /* WorkoutScreen.swift */,
+				E63230037F6E9025E845E6FD /* InfoPlist.strings */,
+				D0251E9BDA2BEC604B5130D3 /* Localizable.strings */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		411545F2323AAAB54DA5AE4F = {
+			isa = PBXGroup;
+			children = (
+				27091D3B7F0DFDE17FFFFD47 /* App */,
+				60DECE2FC1729575C92B47AB /* Sources */,
+				D0026404F5C4CB7573A2BE71 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		60DECE2FC1729575C92B47AB /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1C23077017866C5DEBD518E0 /* OneMotionCore */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		D0026404F5C4CB7573A2BE71 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				299E854C4BB8273DEDC5D297 /* OneMotion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BF8F06178CEAA43FDA2F7C29 /* OneMotion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A633E64D1ECD45CE8B0168E /* Build configuration list for PBXNativeTarget "OneMotion" */;
+			buildPhases = (
+				EDC50C0F9A6E2BB05878EF82 /* Sources */,
+				407EF5CD2CC129C6520F91E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OneMotion;
+			packageProductDependencies = (
+			);
+			productName = OneMotion;
+			productReference = 299E854C4BB8273DEDC5D297 /* OneMotion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C756D7EE8CC258DF11A682DE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 32D3A28D3EB8B528FD74CAD6 /* Build configuration list for PBXProject "OneMotion" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 411545F2323AAAB54DA5AE4F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D0026404F5C4CB7573A2BE71 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BF8F06178CEAA43FDA2F7C29 /* OneMotion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		407EF5CD2CC129C6520F91E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				537389A723332FBABCD6CE4E /* Assets.xcassets in Resources */,
+				60D500C9B8F3EDCFF8EE55CF /* Drills.json in Resources */,
+				24D2262E25FC8A2EB2BE799C /* InfoPlist.strings in Resources */,
+				DD06517301F70CD1628CF140 /* Localizable.strings in Resources */,
+				69B65F34F57CC6D7F29B80F7 /* PrivacyInfo.xcprivacy in Resources */,
+				06E9B9E77A9FFBD6290CF45B /* ReferenceManifest.json in Resources */,
+				0FA82E3FCD6D2AD0BC1D2A12 /* curry_v3.json in Resources */,
+				59CFF6FD4F9BD184E389BB54 /* curry_v3_reference.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EDC50C0F9A6E2BB05878EF82 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D39AEEAF48446F05DF2AE533 /* AccountSettings.swift in Sources */,
+				6834D853A6F4DF593885DC7B /* AccountSync.swift in Sources */,
+				8244562D74E39528EFAF7B5B /* Analysis.swift in Sources */,
+				5866AC482D1D11317943620F /* AttemptReview.swift in Sources */,
+				1C3C635C6354FF221546AE7C /* BatchRanges.swift in Sources */,
+				4B1906F41EF928B666FCE64F /* Capture.swift in Sources */,
+				12D87B77D8CA9E9F9ABE684C /* CoachPanel.swift in Sources */,
+				0D1EAA4C33A60EBB16DAC168 /* CoachSearch.swift in Sources */,
+				FD39DDC42DC6F0498CCB0F7E /* ComparePanel.swift in Sources */,
+				46F871CD4A4C8633909430E0 /* Court.swift in Sources */,
+				C59B69FC4F9FB3FAAA613545 /* CourtGuide.swift in Sources */,
+				884305E9D3CB1BADC52C19BF /* CourtLineTracker.swift in Sources */,
+				16ABC2C780D974FB6D921108 /* CourtLines.swift in Sources */,
+				17A34B3CB5BED7E93BCD67EA /* CourtMedia.swift in Sources */,
+				628A0140278E51A3381F2208 /* CourtOverlay.swift in Sources */,
+				8F8DFFAAF31E9C8E5F7A29DC /* CourtRange.swift in Sources */,
+				116EEECE7AC24270111F2BD9 /* CourtVision.swift in Sources */,
+				CF485AF095B828F86D8B297C /* DayComparison.swift in Sources */,
+				5A7A9FF287A7E52DCA1054E3 /* DevicePose.swift in Sources */,
+				BD62232FDAA09255BC528ADB /* DrillCoach.swift in Sources */,
+				D82CF8E93365A231A5F0EC14 /* DrillInsights.swift in Sources */,
+				1FD1123631B5EEEEBB221EAD /* DrillPicker.swift in Sources */,
+				5D1875352A1DC65107460BCD /* DrillReview.swift in Sources */,
+				F439A46DB1AC0FA5508D388B /* DrillTrends.swift in Sources */,
+				70AB96D1FF4823B981A8737B /* DuoCapture.swift in Sources */,
+				22CDE63653C10D35CA6DE1C5 /* DuoDemo.swift in Sources */,
+				AAA6FE882B1781C4469B17A9 /* FormGuide.swift in Sources */,
+				B476F6D6CE0541FAC0D5F83D /* HandReview.swift in Sources */,
+				5E8AA90E00387EC0B61FC9E0 /* Language.swift in Sources */,
+				7822D4940A117A1D2432082A /* LiveRecorder.swift in Sources */,
+				85FAFC297554EC5E0A86B499 /* LocalShot.swift in Sources */,
+				1864B8B8A842E1F5881C01F3 /* Monitor.swift in Sources */,
+				AC7B1E47105B64BBC0773558 /* MotionStyle.swift in Sources */,
+				5F7E51AA8BB8D0EDC5777174 /* OneMotion.swift in Sources */,
+				AE093FD7C4428C7354847368 /* Playback.swift in Sources */,
+				B07A7500C185C2B22DC84464 /* PoseSurface.swift in Sources */,
+				144B1B2A229F1A006332A8D2 /* Practice.swift in Sources */,
+				360C1EC47081FB721FEA704D /* PracticeSession.swift in Sources */,
+				A6011CF0A1F002160CB88A65 /* RangeEdit.swift in Sources */,
+				9780EE9A96C9B1EB7A961FB8 /* RecordingGuard.swift in Sources */,
+				E2675D60D6227E5AC668E3EE /* ReelPlayer.swift in Sources */,
+				36C26E9806B18C4BDEA907D3 /* ReferenceFilm.swift in Sources */,
+				B88025CD365F815ACE6B28EE /* ReleaseReadings.swift in Sources */,
+				BD5680071F66F13B25E8457F /* ReleaseReplay.swift in Sources */,
+				1250DA09904D3D519ABF09CB /* ReleaseTimeline.swift in Sources */,
+				6B9E2C6C6DC9E344AFD06D7E /* Review.swift in Sources */,
+				52B202382014ED2EF2C9F9C2 /* ReviewSlice.swift in Sources */,
+				340DDFFE6ED86C5E4C45A35E /* RimMotion.swift in Sources */,
+				609BCA3FF8D06104DC5FA800 /* Service.swift in Sources */,
+				86F073F4475D10943535E0F9 /* ShootingProgress.swift in Sources */,
+				BBF5EA6FBB3ECCF569554772 /* ShotChart.swift in Sources */,
+				76D76188C528F30E34F49AD1 /* ShotCoach.swift in Sources */,
+				91A0FA4B32C8D237E65F21B0 /* ShotComparison.swift in Sources */,
+				99E8B65F15FB351CDB75EC22 /* ShotMetric.swift in Sources */,
+				7C6CC6ECCB7753F79AFD93BC /* ShotPose.mlpackage in Sources */,
+				93C0E17864AF9394EB12CFA7 /* ShotReview.swift in Sources */,
+				BA30B9384740EF3CADC34FE0 /* ShotTools.swift in Sources */,
+				85048CAEE22E93E15CE7DD16 /* SpatialReview.swift in Sources */,
+				F64B995F7FC54ECC6337AF2E /* SpatialShot.swift in Sources */,
+				086E40C35C1CD7904A2DB7E5 /* StudioComponents.swift in Sources */,
+				D9DE8FB3D65F36EAC73B282A /* SyncClient.swift in Sources */,
+				F7C0B174794C02744FDC4999 /* SyncRecord.swift in Sources */,
+				6A04E18D9B1AA565B142B20B /* TrainingSession.swift in Sources */,
+				5E2A6521EE10A14DC330EAB8 /* UnfoldFlight.swift in Sources */,
+				8370B2BFFF5A6CD7491DA5D0 /* WorkoutClip.swift in Sources */,
+				BBB2D1065C505AB13C08CB09 /* WorkoutHistory.swift in Sources */,
+				49C6E1D5F3CD3BB2CFC9AD3E /* WorkoutMedia.swift in Sources */,
+				9DD2167050D509EE576A6EED /* WorkoutMovie.swift in Sources */,
+				BE89C1362E206A5BEECD3B05 /* WorkoutReview.swift in Sources */,
+				84208F7D549B9EDBF9706213 /* WorkoutScreen.swift in Sources */,
+				FB8E71E520EACDF01F15E44D /* WorkoutStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		D0251E9BDA2BEC604B5130D3 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BB36B82F2CB0D789D25B889F /* en */,
+				5DC52977AE5B97D8C068E137 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		E63230037F6E9025E845E6FD /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7DDB0939DE999BB5FB5DC69C /* en */,
+				2C3F4835B73D8B88BC40FA5D /* zh-Hans */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0CF615427B0611042C61F55E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OneMotion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.onemotion.practice;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		78E5E98461C96199679B4005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 10;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.6.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C1AF36919616EDB01E79F04D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 10;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.6.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CBAC1DC574E7F6822F1F2F6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OneMotion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.onemotion.practice;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A633E64D1ECD45CE8B0168E /* Build configuration list for PBXNativeTarget "OneMotion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CF615427B0611042C61F55E /* Debug */,
+				CBAC1DC574E7F6822F1F2F6A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		32D3A28D3EB8B528FD74CAD6 /* Build configuration list for PBXProject "OneMotion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78E5E98461C96199679B4005 /* Debug */,
+				C1AF36919616EDB01E79F04D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C756D7EE8CC258DF11A682DE /* Project object */;
+}

@@ -222,8 +222,8 @@ def _upload_clip(
             with inference_slot(cfg.analysis_concurrency):
                 backend = get_backend(cfg)
                 if media_source and media_source.subject_roi is not None:
-                    if backend.name != "yolo":
-                        raise ValueError("subject ROI requires the YOLO pose backend")
+                    if backend.name not in {"yolo", "rtmo"}:
+                        raise ValueError("subject ROI requires the YOLO or RTMO pose backend")
                     sequence = backend.estimate_video(video_path, subject_roi=media_source.subject_roi)
                 else:
                     sequence = backend.estimate_video(video_path)

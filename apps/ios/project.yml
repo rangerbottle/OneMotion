@@ -1,0 +1,65 @@
+name: OneMotion
+options:
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.6.0"
+    CURRENT_PROJECT_VERSION: "10"
+targets:
+  OneMotion:
+    type: application
+    platform: iOS
+    entitlements:
+      path: OneMotion.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+    sources:
+      - path: App
+      - path: Sources/OneMotionCore
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: OneMotion
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIBackgroundModes: [processing]
+        BGTaskSchedulerPermittedIdentifiers: ["$(PRODUCT_BUNDLE_IDENTIFIER).workout-sync"]
+        NSHealthShareUsageDescription: Match heart rate recorded during this drill with shot times to show accuracy by heart rate on this phone.
+        NSCameraUsageDescription: Record shooting workouts and track the ball, hoop and court lines on this phone.
+        NSPhotoLibraryAddUsageDescription: Save your compressed practice recordings to Photos.
+        NSLocalNetworkUsageDescription: Connect to your paired Mac for workout sync and send selected shots for analysis.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      # The per-pixel tracking loop must keep up with capture when running
+      # directly from Xcode. Override with -Onone to step through the detector.
+      configs:
+        Debug:
+          SWIFT_OPTIMIZATION_LEVEL: "-O"
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.onemotion.practice
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+schemes:
+  OneMotion:
+    build:
+      targets:
+        OneMotion: all

@@ -18,6 +18,12 @@ def _build_backend(name: str, model_path: str, rf_api_key: str | None, timeout_s
 
         return YoloPoseBackend(weights_path=Path(model_path), timeout_s=timeout_s)
 
+    if name == "rtmo":
+        from app.pose.rtm_backend import RtmPoseBackend
+
+        return RtmPoseBackend(pose_model_path=Path(model_path), variant="rtmo",
+                              pose_input_size=(640, 640), timeout_s=timeout_s)
+
     from app.pose.rfdetr_backend import RfDetrPoseBackend
 
     return RfDetrPoseBackend(rf_api_key)
