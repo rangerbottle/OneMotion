@@ -15,6 +15,8 @@ dependencies = [
     "torch>=2.14.0",
     "torchvision>=0.29.0",
     "imageio-ffmpeg>=0.6.0",
+    "qrcode>=8.2",
+    "cryptography>=45",
 ]
 
 [dependency-groups]

@@ -87,6 +87,23 @@ class ShotRating(BaseModel):
     reason: str | None = None
 
 
+class CameraViewEstimate(BaseModel):
+    """Uncalibrated body-projection hint for reference viewing, never scoring."""
+
+    view: Literal["side", "oblique", "frontal_or_rear", "unknown"]
+    confidence: float = Field(ge=0.0, le=1.0, description="Heuristic evidence strength, not a calibrated camera-angle probability")
+    coverage: float = Field(ge=0.0, le=1.0)
+    sampled_frames: int = Field(ge=0)
+    valid_frames: int = Field(ge=0)
+    projected_body_width_ratio: float | None = None
+    window_start_ms: int | None = None
+    window_end_ms: int | None = None
+    recommended_views: list[Literal["side", "oblique", "front", "rear"]] = Field(default_factory=list)
+    reasons: list[str] = Field(default_factory=list)
+    method: Literal["pose_2d_view_hint_v1"] = "pose_2d_view_hint_v1"
+    scoring_eligible: Literal[False] = False
+
+
 class AnalysisResult(BaseModel):
     analysis_id: str
     benchmark_version: str
